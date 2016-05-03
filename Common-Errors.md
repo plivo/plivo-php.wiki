@@ -7,12 +7,14 @@ This page is to record common errors and solutions that can occur when using [pl
 If you get a `GuzzleHttp\Exception\RequestException` error like this:
 
 ```
-( ! ) Fatal error: Uncaught exception 'GuzzleHttp\Exception\RequestException' with message 'cURL error 60: SSL 
-certificate problem: self signed certificate in certificate chain (see http://curl.haxx.se/libcurl/c/libcurl-
-errors.html)' in C:\wamp\www\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php on line 187
+( ! ) Fatal error: Uncaught exception 'GuzzleHttp\Exception\RequestException' with 
+message 'cURL error 60: SSL certificate problem: self signed certificate in 
+certificate chain (see http://curl.haxx.se/libcurl/c/libcurl-errors.html)' in 
+C:\wamp\www\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php on line 187
 
-( ! ) GuzzleHttp\Exception\RequestException: cURL error 60: SSL certificate problem: self signed certificate in 
-certificate chain (see http://curl.haxx.se/libcurl/c/libcurl-errors.html) in 
+( ! ) GuzzleHttp\Exception\RequestException: cURL error 60: SSL certificate 
+problem:self signed certificate in certificate chain (see 
+http://curl.haxx.se/libcurl/c/libcurl-errors.html) in 
 C:\wamp\www\vendor\guzzlehttp\guzzle\src\Handler\CurlFactory.php on line 187
 ```
 
